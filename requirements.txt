@@ -1,0 +1,4 @@
+# 生成图表的依赖（脚本 scripts/make_figures.py）
+matplotlib>=3.7
+pandas>=2.0
+numpy>=1.24

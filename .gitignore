@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 运行时产物（图表由 scripts/make_figures.py 生成，可提交也可忽略）
+# figures/*.png   # 默认保留图表，注释掉即忽略
+
+# 本地预览 / 构建产物
+_preview/
+dist/
+
+# 系统
+.DS_Store
+Thumbs.db
